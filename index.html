@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101314">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Outliers">
+<title>Outliers — the world's oddest live radio</title>
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Share+Tech+Mono&display=swap">
+<style>
+:root{
+  --bg:#101314; --ink:#F4E9D0; --teal:#7FD1C7; --teal-dim:#5E7C79; --yellow:#F7D774; --pink:#F2A0B3; --violet:#BBA8F5;
+  --amber:#E8C36A; --green:#9DD3A8; --red:#E2473B; --coral:#FF7A6B; --muted:#7D7A72; --body:#C9CFC9;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:'JetBrains Mono',ui-monospace,monospace;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit}
+.app{max-width:480px;margin:0 auto;min-height:100svh;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}
+header{display:flex;justify-content:space-between;align-items:baseline;padding:calc(14px + env(safe-area-inset-top)) 18px 10px}
+.brand{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:22px;letter-spacing:.04em}
+.count{font-size:11px;letter-spacing:.1em;color:var(--teal)}
+
+/* map */
+.map{position:relative;width:100%;aspect-ratio:2/1;background:#0C1112;border-top:1px solid #1F2A2B;border-bottom:1px solid #1F2A2B;overflow:hidden}
+.map svg.grid{position:absolute;inset:0;width:100%;height:100%}
+.dot{position:absolute;width:22px;height:22px;margin:-11px 0 0 -11px;border:0;background:transparent;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.dot i{display:block;width:6px;height:6px;border-radius:50%;background:#3F6E6A;transition:background .4s,transform .4s}
+.dot.ok i{background:#5FA8A0}
+.dot.cur i{background:var(--coral);transform:scale(1.4)}
+.ring{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;border:1px solid rgba(255,122,107,.55);transition:left .7s ease,top .7s ease;pointer-events:none}
+.ring::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(255,122,107,.25);animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{from{transform:scale(.6);opacity:1}to{transform:scale(1.5);opacity:0}}
+.tag{position:absolute;font-size:10px;color:#FFB4A9;white-space:nowrap;transition:left .7s ease,top .7s ease;pointer-events:none}
+
+/* info */
+.info{padding:14px 18px 0;display:flex;flex-direction:column;gap:7px}
+h1{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:34px;line-height:1;text-transform:uppercase}
+.place{font-size:12px;color:var(--teal)}
+.place span{color:var(--teal-dim)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;font-size:11px}
+.chips span{padding:4px 8px;border-radius:3px}
+.c-time{background:#2A2614;color:var(--yellow)}
+.c-lang{background:#2E1A22;color:var(--pink)}
+.c-odd{background:#221E33;color:var(--violet)}
+.note{margin:0;font-size:12px;line-height:1.6;color:var(--body)}
+.spacer{flex:1;min-height:6px}
+
+/* head unit */
+.unit{margin:0 10px 12px;padding:14px 12px 12px;background:#1B1B1A;border-radius:6px;border:1px solid #2D2C29;box-shadow:inset 0 2px 0 #2A2926,0 10px 30px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:10px}
+.cd{display:flex;align-items:center;gap:8px}
+.cd .slot{flex:1;height:8px;border-radius:4px;background:#050505;box-shadow:inset 0 2px 3px rgba(0,0,0,.9),0 1px 0 #2E2D2A}
+.cd span{font-size:8px;letter-spacing:.2em;color:#6E6B63}
+.cd button{width:44px;min-height:28px;border-radius:3px;background:#2A2927;color:#A9A59C;border:1px solid #3A3936;font-size:11px;cursor:pointer}
+.row{display:flex;align-items:center;gap:10px}
+.knob{width:54px;height:54px;flex-shrink:0;border-radius:50%;border:3px solid #8E8B83;background:#2A2927;color:#A9A59C;font-size:8px;letter-spacing:.08em;cursor:pointer;box-shadow:inset 0 -3px 6px rgba(0,0,0,.6);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:0}
+.knob .led{width:6px;height:6px;border-radius:50%;background:#3A2A22}
+.knob.on .led{background:#FF5A3C;box-shadow:0 0 6px #FF5A3C}
+.knob:active{transform:rotate(-12deg)}
+.dial{flex:1;height:78px;position:relative;background:#0D0C08;border:2px solid #050504;border-radius:3px;box-shadow:inset 0 0 14px rgba(255,190,90,.12);overflow:hidden}
+.scale{position:absolute;left:30px;right:10px;height:12px;font-family:'Share Tech Mono',monospace;font-size:10px}
+.scale::before{position:absolute;left:-24px;top:0;font-size:9px;opacity:.8}
+.scale.fm::before{content:'FM'}.scale.am::before{content:'AM'}
+.scale b{position:absolute;transform:translateX(-50%);font-weight:400}
+.scale.fm{top:6px;color:var(--amber);text-shadow:0 0 5px rgba(232,195,106,.5)}
+.scale.am{bottom:6px;color:var(--green);text-shadow:0 0 5px rgba(157,211,168,.45)}
+.ticks{position:absolute;left:30px;right:10px;top:22px;height:6px;background:repeating-linear-gradient(90deg,#6E5A2C 0 1px,transparent 1px 10px)}
+.needle{position:absolute;top:2px;bottom:2px;width:2px;margin-left:-1px;background:var(--red);box-shadow:0 0 4px rgba(226,71,59,.8);transition:left .7s cubic-bezier(.3,1.4,.5,1),opacity .4s}
+.needle.park{opacity:.35}
+.lamp{position:absolute;right:8px;top:36px;font-family:'Share Tech Mono',monospace;font-size:9px;letter-spacing:.04em;text-align:right;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bars{display:flex;gap:2px;align-items:flex-end;height:14px;position:absolute;left:30px;top:33px}
+.bars i{display:block;width:3px;background:#2E2614}
+.bars i.on{background:var(--amber)}
+.controls{display:flex;gap:8px}
+.controls button{flex:1;min-height:44px;border-radius:3px;background:#2A2927;border:1px solid #3A3936;color:#C9C5BB;font-size:11px;letter-spacing:.08em;cursor:pointer}
+.controls button.bank{flex:1.4;color:var(--ink)}
+.controls button.bank small{display:block;font-size:8px;letter-spacing:.12em;color:var(--muted);margin-top:2px}
+.presets{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+.preset{display:flex;flex-direction:column;gap:5px}
+.preset button{min-height:44px;border-radius:3px;font-family:'Share Tech Mono',monospace;font-size:16px;cursor:pointer;background:linear-gradient(#D6D3CB,#9C998F);color:#2B2A27;border:1px solid #5A5853;box-shadow:0 3px 0 #4A4843;transition:transform .08s}
+.preset button.down{background:#8C8A84;color:#1B1B1A;box-shadow:inset 0 3px 5px rgba(0,0,0,.5);transform:translateY(2px)}
+.preset button:disabled{opacity:.25;cursor:default}
+.preset span{font-family:'Share Tech Mono',monospace;font-size:10px;letter-spacing:.06em;text-align:center;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foot{display:flex;justify-content:space-between;font-size:8px;letter-spacing:.18em;color:#6E6B63}
+.credit{padding:0 18px 10px;font-size:10px;line-height:1.5;color:#5E6662}
+.credit a{color:#7FA9A3}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (min-width:700px){.app{padding-top:24px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <span class="brand">OUTLIERS</span>
+    <span class="count" id="count">24 ON THE DIAL</span>
+  </header>
+
+  <div class="map" id="map" aria-label="Map of stations">
+    <svg class="grid" viewBox="0 0 360 180" preserveAspectRatio="none" aria-hidden="true"><g stroke="#162021" stroke-width="1" vector-effect="non-scaling-stroke"><path d="M0 45H360M0 90H360M0 135H360M90 0V180M180 0V180M270 0V180" vector-effect="non-scaling-stroke"/></g></svg>
+    <div class="ring" id="ring"></div>
+    <div class="tag" id="tag"></div>
+  </div>
+
+  <section class="info" aria-live="polite">
+    <h1 id="name"></h1>
+    <div class="place" id="place"></div>
+    <div class="chips">
+      <span class="c-time" id="time"></span>
+      <span class="c-lang" id="lang"></span>
+      <span class="c-odd" id="odd"></span>
+    </div>
+    <p class="note" id="note"></p>
+  </section>
+
+  <div class="spacer"></div>
+
+  <div class="unit">
+    <div class="cd">
+      <div class="slot" aria-hidden="true"></div>
+      <span>COMPACT DISC</span>
+      <button id="eject" aria-label="Eject disc">⏏</button>
+    </div>
+    <div class="row">
+      <button class="knob" id="power" aria-label="Power"><span class="led"></span>PWR</button>
+      <div class="dial" id="dial">
+        <div class="scale fm" id="fmScale"></div>
+        <div class="ticks"></div>
+        <div class="scale am" id="amScale"></div>
+        <div class="bars" id="bars" aria-hidden="true"></div>
+        <div class="lamp" id="lamp"></div>
+        <div class="needle" id="needle"></div>
+      </div>
+      <button class="knob" id="tune" aria-label="Tune to next station"><span class="led" style="visibility:hidden"></span>TUNE</button>
+    </div>
+    <div class="controls">
+      <button id="prev" aria-label="Seek back">◂ SEEK</button>
+      <button id="bank" class="bank" aria-label="Change preset bank">BANK <span id="bankLetter">A</span><small id="bankName"></small></button>
+      <button id="next" aria-label="Seek forward">SEEK ▸</button>
+    </div>
+    <div class="presets" id="presets"></div>
+    <div class="foot"><span>AM / FM STEREO · CD</span><span>MANUAL TUNING</span></div>
+  </div>
+  <p class="credit">Every station here broadcasts over the air. Streams are looked up live in the <a href="https://www.radio-browser.info" target="_blank" rel="noopener">Radio Browser</a> directory; if a station shows NO SIGNAL, its stream is down or it is off air.</p>
+  <div class="sr" aria-live="assertive" id="announce"></div>
+</div>
+
+<audio id="audio" preload="none" playsinline></audio>
+
+<script>
+(function(){
+'use strict';
+
+/* ---------- The stations ---------- */
+var S = [
+ {id:'lra36', name:'LRA36 Arcángel San Gabriel', short:'LRA36', tag:'ICE', lat:-63.398, lon:-56.998, band:'FM', f:96.7, alt:'SW 15476', place:'Esperanza Base, Antarctica', tz:'America/Argentina/Buenos_Aires', lang:'Spanish', odd:'place',
+  note:'Run by Argentina’s Joint Antarctic Command since 1979, and the only public station broadcasting from Antarctica on shortwave. It transmits intermittently, so expect long silences.',
+  q:[['LRA36','AR'],['LRA 36','AR'],['Arcángel','AR'],['Arcangel','AR'],['Antártida','AR']], must:/lra|arc[aá]ngel|ant[aá]rtida/i},
+ {id:'kbrw', name:'KBRW', short:'KBRW', tag:'TOP', lat:71.29, lon:-156.79, band:'AM', f:680, place:'Utqiaġvik, Alaska', tz:'America/Anchorage', lang:'Iñupiaq / English', odd:'place',
+  note:'Top of the World Radio: 10,000 watts on the Arctic coast, the only station serving some 88,000 square miles. Its stream is believed to be the northernmost broadcast audio online.',
+  q:[['KBRW','US']], must:/kbrw/i},
+ {id:'falklands', name:'Falklands Radio', short:'FALKLANDS', tag:'SOUTH', lat:-51.69, lon:-57.86, band:'FM', f:88.3, alt:'AM 530', place:'Stanley, Falkland Islands', tz:'Atlantic/Stanley', lang:'English', odd:'place',
+  note:'The islands’ only local broadcaster. It began in 1929 as a wired service in Stanley and now reaches roughly 3,000 people across East and West Falkland.',
+  q:[['Falkland','FK'],['Falklands Radio',null]], must:/falkland/i},
+ {id:'knr', name:'KNR Radio', short:'KNR', tag:'NUUK', lat:64.18, lon:-51.72, band:'AM', f:650, place:'Nuuk, Greenland', tz:'America/Nuuk', lang:'Greenlandic', odd:'language',
+  note:'Greenland’s national station, mostly in Kalaallisut. Its medium-wave signal reaches ships at sea and in the fjords, carrying ice warnings in Greenlandic and Danish. On air 07:00–23:00.',
+  q:[['KNR','GL'],['Kalaallit','GL']], must:/knr|kalaallit/i},
+ {id:'kvf', name:'Útvarp Føroya', short:'KVF', tag:'FAROE', lat:62.01, lon:-6.77, band:'FM', f:89.9, place:'Tórshavn, Faroe Islands', tz:'Atlantic/Faroe', lang:'Faroese', odd:'language',
+  note:'Founded in 1957; before it, the Faroese could only listen to foreign stations. Now part of Kringvarp Føroya, the national broadcaster, and on air around the clock in Faroese.',
+  q:[['Kringvarp','FO'],['KVF','FO'],['Útvarp','FO'],['Utvarp','FO']], must:/kringvarp|kvf|[uú]tvarp/i},
+ {id:'norfolk', name:'Radio Norfolk', short:'NORFOLK', tag:'PINES', lat:-29.03, lon:167.95, band:'FM', f:89.9, alt:'AM 1566', place:'Norfolk Island', tz:'Pacific/Norfolk', lang:'English', odd:'place',
+  note:'Callsign VL2NI. Its 1566 AM transmitter stays on air even when the whole island loses power. In 2025 it passed from government hands to a community company.',
+  q:[['Norfolk','NF'],['Radio Norfolk','AU'],['VL2NI',null]], must:/norfolk|vl2ni/i},
+
+ {id:'kiribati', name:'Radio Kiribati', short:'TARAWA', tag:'ATOLL', lat:1.33, lon:172.98, band:'AM', f:1440, place:'Tarawa, Kiribati', tz:'Pacific/Tarawa', lang:'Gilbertese', odd:'language',
+  note:'One 10 kW medium-wave transmitter on an atoll about 1,000 miles south of Hawaii, broadcasting mainly in Gilbertese. It relays Parliament live when the House sits.',
+  q:[['Kiribati','KI'],['Kiribati',null]], must:/kiribati/i},
+ {id:'tuvalu', name:'Radio Tuvalu', short:'FUNAFUTI', tag:'REEF', lat:-8.52, lon:179.2, band:'AM', f:621, place:'Funafuti, Tuvalu', tz:'Pacific/Funafuti', lang:'Tuvaluan', odd:'place',
+  note:'The nation’s only station, on 5 kW from Funafuti since 14 August 1975. Japanese funding built a new AM studio in 2011, and the signal now reaches all nine islands.',
+  q:[['Tuvalu','TV'],['Tuvalu',null]], must:/tuvalu/i},
+ {id:'rapanui', name:'He Re’o Ote Rapa Nui', short:'RAPA NUI', tag:'MOAI', lat:-27.15, lon:-109.43, band:'FM', f:92.3, place:'Hanga Roa, Easter Island', tz:'Pacific/Easter', lang:'Rapa Nui / Spanish', odd:'language',
+  note:'Founded in 2019 by Matías Riroroko, a Rapa Nui man working to keep his people’s language and culture alive, on one of the most isolated inhabited islands on Earth.',
+  q:[['Rapa Nui','CL'],['Re\'o','CL'],['Reo Ote','CL']], must:/rapa\s?nui|re.?o/i},
+ {id:'purga', name:'Radio Purga', short:'PURGA', tag:'SNOW', lat:64.73, lon:177.51, band:'FM', f:102.8, place:'Anadyr, Chukotka', tz:'Asia/Anadyr', lang:'Russian', odd:'place',
+  note:'“Blizzard”. Chukotka’s first FM station; staff joke that they read the news at the speed of the local wind, 30 metres a second. Listen for explanations of the Chukchi yaranga tent.',
+  q:[['Пурга','RU'],['Purga','RU']], must:/пурга|purga/i},
+ {id:'tetim', name:'Radio Tetim', short:'TETIM', tag:'SAKHA', lat:62.03, lon:129.73, band:'FM', f:107.1, place:'Yakutsk, Sakha Republic', tz:'Asia/Yakutsk', lang:'Yakut (Sakha)', odd:'language',
+  note:'The radio arm of NVK Sakha, Yakutia’s main broadcaster, playing popular songs in the Yakut language from Yakutsk, often called the coldest city on Earth.',
+  q:[['Тэтим','RU'],['Tetim','RU'],['Саха','RU']], must:/тэтим|tetim/i},
+ {id:'victoria', name:'Radio Victoria Sakha', short:'VICTORIA', tag:'NOTICES', lat:62.10, lon:129.9, band:'FM', f:104.5, place:'Yakutia, Russia', tz:'Asia/Yakutsk', lang:'Yakut (Sakha)', odd:'sound',
+  note:'Sakha-language songs, with listeners’ classified notices read out on air between them: radio as the village noticeboard.',
+  q:[['Виктория','RU'],['Victoria Sakha','RU']], must:/виктория|victoria/i},
+
+ {id:'sami', name:'Yle Sámi Radio', short:'SÁMI', tag:'SÁPMI', lat:68.91, lon:27.03, band:'FM', f:101.9, place:'Inari, Finnish Lapland', tz:'Europe/Helsinki', lang:'Northern, Inari & Skolt Sámi', odd:'language',
+  note:'The only media in the world that regularly broadcasts radio in Inari and Skolt Sámi. Inari Sámi has around 400 speakers, almost all around Lake Inari.',
+  q:[['Sámi','FI'],['Sami','FI'],['Sápmi','FI']], must:/s[aá]mi|s[aá]pmi/i},
+ {id:'rtr', name:'Radio RTR', short:'RTR', tag:'ROMANSH', lat:46.85, lon:9.53, band:'DAB+', f:null, place:'Chur, Graubünden', tz:'Europe/Zurich', lang:'Romansh', odd:'language',
+  note:'Switzerland’s fourth national language, on air 24 hours a day. Romansh has been on Swiss radio since the 1920s; today it is carried on DAB+ digital radio.',
+  q:[['RTR','CH'],['Rumantsch','CH']], must:/rtr|rumantsch/i},
+ {id:'frysk', name:'Omrop Fryslân', short:'FRYSLÂN', tag:'FRYSK', lat:53.2, lon:5.8, band:'FM', f:92.2, place:'Leeuwarden, Friesland', tz:'Europe/Amsterdam', lang:'West Frisian', odd:'language',
+  note:'The only broadcaster in the Netherlands that doesn’t broadcast in Dutch: news, talk and music in West Frisian for the province of Fryslân.',
+  q:[['Omrop Frysl','NL'],['Omrop','NL']], must:/omrop/i},
+ {id:'bbs', name:'BBS Radio', short:'BBS', tag:'DZONGKHA', lat:27.47, lon:89.64, band:'SW', f:6035, place:'Thimphu, Bhutan', tz:'Asia/Thimphu', lang:'Dzongkha', odd:'language',
+  note:'Bhutan’s radio began in 1973 with three chairs, a table and a transmitter rented from the Thimphu telegraph office. A Dzongkha-only channel has run 24 hours a day since 2013.',
+  q:[['BBS','BT'],['Bhutan','BT'],['Bhutan',null]], must:/bbs|bhutan/i},
+ {id:'pio', name:'Radio Pío XII', short:'PÍO XII', tag:'MINERS', lat:-17.97, lon:-67.11, band:'FM', f:99.9, place:'Oruro, Bolivia', tz:'America/La_Paz', lang:'Spanish / Quechua', odd:'history',
+  note:'Founded in 1959 by Catholic missionaries in the tin-mining town of Siglo XX, it became the miners’ voice and was silenced under military rule. Now a network with studios in Siglo XX, Oruro and Cochabamba.',
+  q:[['Pío XII','BO'],['Pio XII','BO'],['Pio 12','BO']], must:/p[ií]o/i},
+
+ {id:'sangabriel', name:'Radio San Gabriel', short:'SAN GABRIEL', tag:'AYMARA', lat:-16.51, lon:-68.19, band:'AM', f:620, place:'El Alto, Bolivia', tz:'America/La_Paz', lang:'Aymara / Spanish', odd:'language',
+  note:'“La Voz del Pueblo Aymara”. On air since 1955, now 25 kW from El Alto, more than 4,000 metres up, reaching the Aymara heartland across La Paz, Oruro and Potosí and into Peru and Chile.',
+  q:[['San Gabriel','BO']], must:/san gabriel/i},
+
+ {id:'amalia', name:'Rádio Amália', short:'AMÁLIA', tag:'FADO', lat:38.72, lon:-9.14, band:'FM', f:92.0, place:'Lisbon, Portugal', tz:'Europe/Lisbon', lang:'Portuguese', odd:'sound',
+  note:'Fado and nothing else, around the clock, since 2009. Taxi drivers made it a favourite in its first year.',
+  q:[['Amália','PT'],['Amalia','PT']], must:/am[aá]lia/i},
+ {id:'la2x4', name:'La 2x4', short:'2X4', tag:'TANGO', lat:-34.6, lon:-58.38, band:'FM', f:92.7, place:'Buenos Aires, Argentina', tz:'America/Argentina/Buenos_Aires', lang:'Spanish', odd:'sound',
+  note:'The city of Buenos Aires’ own station, which it says is the only radio in the world devoted entirely to tango.',
+  q:[['2x4','AR'],['La 2x4',null]], must:/2\s?x\s?4/i},
+ {id:'kriti', name:'Kriti FM', short:'KRITI', tag:'LYRA', lat:37.98, lon:23.73, band:'FM', f:87.5, place:'Athens, Greece', tz:'Europe/Athens', lang:'Greek (Cretan)', odd:'sound',
+  note:'Nothing but the music of Crete, its lyra-led dances and songs, broadcast into the capital 24 hours a day since 2000.',
+  q:[['Kriti','GR'],['Κρήτη','GR']], must:/kriti|κρήτη|κρητη/i},
+ {id:'veseljak', name:'Radio Veseljak', short:'VESELJAK', tag:'POLKA', lat:46.05, lon:14.51, band:'FM', f:94.9, place:'Ljubljana, Slovenia', tz:'Europe/Ljubljana', lang:'Slovene', odd:'sound',
+  note:'“24 hours of Slovenian music”: accordion-led polkas and waltzes from bands such as Ansambel Slovenija, with the odd Slovene pop song slipped in.',
+  q:[['Veseljak','SI']], must:/veseljak/i},
+ {id:'danko', name:'Dankó Rádió', short:'DANKÓ', tag:'NÓTA', lat:47.5, lon:19.04, band:'FM', f:null, place:'Budapest, Hungary (national)', tz:'Europe/Budapest', lang:'Hungarian', odd:'sound',
+  note:'Hungarian public radio’s station for magyar nóta, Roma (“gypsy”) bands, operetta and folk song, launched on 22 December 2012 on the AM and FM frequencies freed up when the regional public stations closed.',
+  q:[['Dankó','HU'],['Danko','HU']], must:/dank[oó]/i},
+ {id:'eviva', name:'Radio Eviva', short:'EVIVA', tag:'YODEL', lat:46.95, lon:7.45, band:'DAB+', f:null, place:'Switzerland (nationwide)', tz:'Europe/Zurich', lang:'Swiss German', odd:'sound',
+  note:'Swiss folk music and yodelling for a listenership mostly over 45, backed by around 3,450 members. Carried on DAB+ digital radio across Switzerland.',
+  q:[['Eviva','CH']], must:/eviva/i}
+];
+var BANKS = [
+  {name:'ICE & ISLANDS', ids:['lra36','kbrw','falklands','knr','kvf','norfolk']},
+  {name:'PACIFIC & SIBERIA', ids:['kiribati','tuvalu','rapanui','purga','tetim','victoria']},
+  {name:'TONGUES', ids:['sami','rtr','frysk','bbs','pio','sangabriel']},
+  {name:'ONE SOUND', ids:['amalia','la2x4','kriti','veseljak','eviva','danko']}
+];
+var BANK_COLORS = ['#9DD3E8','#7FD1C7','#BBA8F5','#F2A0B3'];
+var byId = {}; S.forEach(function(s,i){ s.i=i; byId[s.id]=s; });
+BANKS.forEach(function(b,bi){ b.ids.forEach(function(id){ byId[id].bank=bi; }); });
+
+/* ---------- Elements ---------- */
+function $(id){ return document.getElementById(id); }
+var audio=$('audio'), map=$('map'), ring=$('ring'), tagEl=$('tag'), needle=$('needle'), lamp=$('lamp'), barsEl=$('bars'), powerBtn=$('power');
+
+/* ---------- Dial scales ---------- */
+function pctFM(f){ return (f-88)/20*100; }
+function pctAM(f){ return (f-530)/(1700-530)*100; }
+[88,92,96,100,104,108].forEach(function(v){ var b=document.createElement('b'); b.textContent=v; b.style.left=pctFM(v)+'%'; if(v===88) b.style.transform='none'; if(v===108) b.style.transform='translateX(-100%)'; $('fmScale').appendChild(b); });
+[530,700,900,1100,1300,1500,1700].forEach(function(v){ var b=document.createElement('b'); b.textContent=String(Math.round(v/10)); b.style.left=pctAM(v)+'%'; if(v===530) b.style.transform='none'; if(v===1700) b.style.transform='translateX(-100%)'; $('amScale').appendChild(b); });
+for(var k=0;k<6;k++){ var bar=document.createElement('i'); bar.style.height=(4+k*2)+'px'; barsEl.appendChild(bar); }
+
+/* ---------- Map dots ---------- */
+function xy(s){ return {x:(s.lon+180)/360*100, y:(90-s.lat)/180*100}; }
+S.forEach(function(s){
+  var p=xy(s), d=document.createElement('button');
+  d.className='dot'; d.style.left=p.x+'%'; d.style.top=p.y+'%';
+  d.setAttribute('aria-label','Tune to '+s.name+', '+s.place);
+  d.appendChild(document.createElement('i'));
+  d.addEventListener('click',function(){ tune(s.i,true); });
+  s.dot=d; map.appendChild(d);
+});
+
+/* ---------- State ---------- */
+var cur=0, bank=0, on=false, status='off', token=0;
+try { var saved=JSON.parse(localStorage.getItem('outliers:last')||'null'); if(saved && byId[saved.id]) { cur=byId[saved.id].i; } } catch(e){}
+bank=S[cur].bank;
+
+/* ---------- Local time ---------- */
+var fmtCache={};
+function localTime(tz){
+  try{
+    if(!fmtCache[tz]) fmtCache[tz]=new Intl.DateTimeFormat('en-GB',{timeZone:tz,hour:'2-digit',minute:'2-digit',weekday:'short'});
+    var parts=fmtCache[tz].formatToParts(new Date()), o={};
+    parts.forEach(function(p){ o[p.type]=p.value; });
+    return o.hour+':'+o.minute+' '+o.weekday;
+  }catch(e){ return ''; }
+}
+
+/* ---------- Render ---------- */
+function bandText(s){ return s.f==null ? s.band : (s.band==='SW' ? 'SW '+s.f+' kHz' : s.band+' '+(s.band==='FM'?s.f.toFixed(1):s.f)); }
+function render(){
+  var s=S[cur], p=xy(s);
+  $('name').textContent=s.name;
+  $('place').innerHTML='';
+  $('place').appendChild(document.createTextNode(s.place+' '));
+  var c=document.createElement('span'); c.textContent='· '+Math.abs(s.lat).toFixed(1)+'°'+(s.lat<0?'S':'N')+' '+Math.abs(s.lon).toFixed(1)+'°'+(s.lon<0?'W':'E'); $('place').appendChild(c);
+  $('time').textContent=localTime(s.tz)+' local';
+  $('lang').textContent=s.lang;
+  $('odd').textContent='odd for '+s.odd;
+  $('note').textContent=s.note;
+  ring.style.left=p.x+'%'; ring.style.top=p.y+'%';
+  tagEl.textContent=s.short;
+  var right=p.x>70;
+  tagEl.style.left=right?'auto':'calc('+p.x+'% + 16px)';
+  tagEl.style.right=right?'calc('+(100-p.x)+'% + 16px)':'auto';
+  tagEl.style.top='calc('+p.y+'% - 6px)';
+  S.forEach(function(o){ o.dot.classList.toggle('cur',o.i===cur); });
+  // needle
+  var pct=null;
+  if(s.band==='FM' && s.f) pct=pctFM(s.f);
+  else if(s.band==='AM' && s.f) pct=pctAM(s.f);
+  needle.classList.toggle('park',pct==null);
+  needle.style.left='calc(30px + (100% - 40px) * '+((pct==null?50:pct)/100)+')';
+  renderLamp(); renderPresets();
+  $('count').textContent=countText();
+  try{ localStorage.setItem('outliers:last',JSON.stringify({id:s.id})); }catch(e){}
+  if('mediaSession' in navigator){ try{ navigator.mediaSession.metadata=new MediaMetadata({title:s.name,artist:s.place,album:'Outliers'}); }catch(e){} }
+}
+function renderLamp(){
+  var s=S[cur], txt, col;
+  if(!on){ txt=bandText(s); col='#6E6B63'; }
+  else if(status==='tuning'){ txt='TUNING…'; col='#E8C36A'; }
+  else if(status==='live'){ txt='● '+bandText(s); col=s.band==='AM'||s.band==='SW'?'#9DD3A8':'#E8C36A'; }
+  else { txt='NO SIGNAL'; col='#E2473B'; }
+  lamp.textContent=txt; lamp.style.color=col;
+  var n = !on?0 : status==='live'?5 : status==='tuning'?1 : 0;
+  Array.prototype.forEach.call(barsEl.children,function(b,i){ b.className=i<n?'on':''; });
+  powerBtn.classList.toggle('on',on);
+}
+function renderPresets(){
+  var b=BANKS[bank], box=$('presets'); box.innerHTML='';
+  $('bankLetter').textContent='ABCD'[bank]; $('bankName').textContent=b.name;
+  for(var j=0;j<6;j++){
+    var id=b.ids[j], wrap=document.createElement('div'), btn=document.createElement('button'), lab=document.createElement('span');
+    wrap.className='preset';
+    btn.textContent=j+1;
+    if(id){
+      var s=byId[id];
+      btn.setAttribute('aria-label','Preset '+(j+1)+': '+s.name);
+      if(s.i===cur){ btn.className='down'; lab.style.color=BANK_COLORS[bank]; }
+      (function(i){ btn.addEventListener('click',function(){ tune(i,true); }); })(s.i);
+      lab.textContent=s.tag;
+    } else { btn.disabled=true; btn.setAttribute('aria-label','Empty preset'); lab.textContent='—'; }
+    wrap.appendChild(btn); wrap.appendChild(lab); box.appendChild(wrap);
+  }
+}
+function countText(){
+  var known=S.filter(function(s){ return s.res!==undefined; }).length, ok=S.filter(function(s){ return s.res && s.res.length; }).length;
+  return known<S.length ? S.length+' ON THE DIAL' : S.length+' ON THE DIAL · '+ok+' WITH SIGNAL';
+}
+
+/* ---------- Static noise (Web Audio, never touches the stream) ---------- */
+var ctx=null, noiseNode=null, noiseGain=null;
+function noise(onoff){
+  try{
+    if(!ctx){ var AC=window.AudioContext||window.webkitAudioContext; if(!AC) return; ctx=new AC(); }
+    if(ctx.state==='suspended') ctx.resume();
+    if(onoff){
+      if(noiseNode) return;
+      var len=ctx.sampleRate*2, buf=ctx.createBuffer(1,len,ctx.sampleRate), d=buf.getChannelData(0);
+      for(var i=0;i<len;i++) d[i]=Math.random()*2-1;
+      noiseNode=ctx.createBufferSource(); noiseNode.buffer=buf; noiseNode.loop=true;
+      var bp=ctx.createBiquadFilter(); bp.type='bandpass'; bp.frequency.value=1800; bp.Q.value=0.6;
+      noiseGain=ctx.createGain(); noiseGain.gain.value=0.0001;
+      noiseNode.connect(bp); bp.connect(noiseGain); noiseGain.connect(ctx.destination);
+      noiseNode.start();
+      noiseGain.gain.exponentialRampToValueAtTime(0.06,ctx.currentTime+0.15);
+    } else if(noiseNode){
+      var n=noiseNode, g=noiseGain; noiseNode=null; noiseGain=null;
+      g.gain.exponentialRampToValueAtTime(0.0001,ctx.currentTime+0.35);
+      setTimeout(function(){ try{ n.stop(); }catch(e){} },450);
+    }
+  }catch(e){}
+}
+
+/* ---------- Stream lookup (Radio Browser) ---------- */
+var MIRRORS=['https://de1.api.radio-browser.info','https://fi1.api.radio-browser.info','https://nl1.api.radio-browser.info','https://at1.api.radio-browser.info'];
+var mirror=0;
+var canHLS=!!audio.canPlayType && audio.canPlayType('application/vnd.apple.mpegurl')!=='';
+function getJSON(path){
+  var tries=0;
+  function attempt(){
+    var url=MIRRORS[mirror]+path;
+    return fetch(url,{headers:{'Accept':'application/json'}}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(function(err){ tries++; mirror=(mirror+1)%MIRRORS.length; if(tries<MIRRORS.length) return attempt(); throw err; });
+  }
+  return attempt();
+}
+var pending={};
+function resolve(s){
+  if(s.res) return Promise.resolve(s.res);
+  if(pending[s.id]) return pending[s.id];
+  try{
+    var c=JSON.parse(localStorage.getItem('outliers:rb:'+s.id)||'null');
+    if(c && Date.now()-c.t<12*3600e3 && c.u && c.u.length){ s.res=c.u; return Promise.resolve(s.res); }
+  }catch(e){}
+  var seen={}, out=[];
+  var chain=Promise.resolve();
+  s.q.forEach(function(q){
+    chain=chain.then(function(){
+      if(out.length>=3) return;
+      var p='/json/stations/search?name='+encodeURIComponent(q[0])+(q[1]?'&countrycode='+q[1]:'')+'&hidebroken=true&order=votes&reverse=true&limit=20';
+      return getJSON(p).then(function(list){
+        list.forEach(function(st){
+          var u=st.url_resolved||st.url||'';
+          if(!/^https:\/\//i.test(u)) return;
+          if(s.must && !s.must.test(st.name||'')) return;
+          var hls=/\.m3u8(\?|$)/i.test(u)||st.hls===1;
+          if(hls && !canHLS) return;
+          if(seen[u]) return; seen[u]=1;
+          out.push({u:u, ok:st.lastcheckok, v:st.votes||0});
+        });
+      }).catch(function(){});
+    });
+  });
+  pending[s.id]=chain.then(function(){
+    out.sort(function(a,b){ return (b.ok-a.ok)||(b.v-a.v); });
+    s.res=out.map(function(o){ return o.u; }).slice(0,4);
+    try{ localStorage.setItem('outliers:rb:'+s.id,JSON.stringify({t:Date.now(),u:s.res})); }catch(e){}
+    s.dot.classList.toggle('ok',s.res.length>0);
+    $('count').textContent=countText();
+    delete pending[s.id];
+    return s.res;
+  });
+  return pending[s.id];
+}
+function prefetchAll(){
+  var queue=S.slice(), active=0;
+  function next(){
+    while(active<3 && queue.length){
+      var s=queue.shift(); active++;
+      resolve(s).then(function(){ active--; next(); },function(){ active--; next(); });
+    }
+  }
+  next();
+}
+
+/* ---------- Playback ---------- */
+var watchdog=null;
+function stopAudio(){ clearTimeout(watchdog); audio.onplaying=audio.onerror=null; try{ audio.pause(); }catch(e){} audio.removeAttribute('src'); try{ audio.load(); }catch(e){} }
+function play(){
+  var my=++token, s=S[cur];
+  status='tuning'; renderLamp(); noise(true);
+  stopAudio();
+  resolve(s).then(function(urls){
+    if(my!==token) return;
+    var i=0;
+    function tryNext(){
+      if(my!==token) return;
+      if(i>=urls.length){ status='nosignal'; renderLamp(); setTimeout(function(){ if(my===token) noise(false); },1600); announce(s.name+': no signal'); return; }
+      var u=urls[i++];
+      clearTimeout(watchdog);
+      audio.onplaying=function(){ if(my!==token) return; clearTimeout(watchdog); status='live'; renderLamp(); noise(false); announce('Now playing '+s.name); };
+      audio.onerror=function(){ if(my!==token) return; tryNext(); };
+      audio.src=u;
+      var pr=audio.play(); if(pr && pr.catch) pr.catch(function(){ if(my===token && audio.paused) { /* autoplay refused or failed */ } });
+      watchdog=setTimeout(function(){ if(my===token && status!=='live') tryNext(); },12000);
+    }
+    tryNext();
+  });
+}
+function announce(t){ $('announce').textContent=t; }
+function tune(i,fromUser){
+  cur=(i+S.length)%S.length; bank=S[cur].bank;
+  render();
+  if(fromUser && !on){ on=true; }
+  if(on) play(); else renderLamp();
+}
+function power(){
+  on=!on;
+  if(on) play(); else { token++; stopAudio(); noise(false); status='off'; }
+  renderLamp();
+}
+
+/* ---------- Controls ---------- */
+powerBtn.addEventListener('click',power);
+$('tune').addEventListener('click',function(){ tune(cur+1,true); });
+$('next').addEventListener('click',function(){ tune(cur+1,true); });
+$('prev').addEventListener('click',function(){ tune(cur-1,true); });
+$('bank').addEventListener('click',function(){ bank=(bank+1)%BANKS.length; renderPresets(); });
+$('eject').addEventListener('click',function(){ var b=$('eject'); b.textContent='NO DISC'; setTimeout(function(){ b.textContent='⏏'; },1400); });
+document.addEventListener('keydown',function(e){
+  if(e.target && /input|textarea/i.test(e.target.tagName)) return;
+  if(e.key==='ArrowRight'){ tune(cur+1,true); } else if(e.key==='ArrowLeft'){ tune(cur-1,true); } else if(e.key===' '){ e.preventDefault(); power(); }
+});
+if('mediaSession' in navigator){
+  try{
+    navigator.mediaSession.setActionHandler('nexttrack',function(){ tune(cur+1,true); });
+    navigator.mediaSession.setActionHandler('previoustrack',function(){ tune(cur-1,true); });
+    navigator.mediaSession.setActionHandler('pause',function(){ if(on) power(); });
+    navigator.mediaSession.setActionHandler('play',function(){ if(!on) power(); });
+  }catch(e){}
+}
+setInterval(function(){ $('time').textContent=localTime(S[cur].tz)+' local'; },30000);
+
+render();
+prefetchAll();
+})();
+</script>
+</body>
+</html>
